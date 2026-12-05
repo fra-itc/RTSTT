@@ -255,3 +255,6 @@ nul
 *.png
 *.ico
 voice_bridge.spec
+
+# Claude Code: permessi locali (possono contenere credenziali)
+.claude/settings.local.json
